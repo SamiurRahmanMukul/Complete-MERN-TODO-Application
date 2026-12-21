@@ -6,11 +6,11 @@
 [![LinkedIn][linkedin-shield]][linkedin-url]
 [![Github][github-shield]][github-url]
 
-![App ScreenShot](https://raw.githubusercontent.com/SamiurRahmanMukul/Complete-MERN-TODO-Application/master/app_screenshot_v1.png)
+![App ScreenShot](https://raw.githubusercontent.com/Sreevarsha/Complete-MERN-TODO-Application/master/app_screenshot_v1.png)
 
 # Complete MERN Stack Todo Application
 
-Hello 👋, I'm Samiur Rahman Mukul. At this repository i will be build a `Complete MERN Stack TODO Application ☋`. Using `Node.js, Express.js, MongoDB, React.js, Redux.js & Tailwind CSS`. So are you interested at this project let's connect with me. Thanks
+Hello 👋, I'm Sreevarsha At this repository i will be build a `Complete MERN Stack TODO Application ☋`. Using `Node.js, Express.js, MongoDB, React.js, Redux.js & Tailwind CSS`. So are you interested at this project let's connect with me. Thanks
 
 <!-- ahead of main parts -->
 
@@ -25,8 +25,8 @@ Hello 👋, I'm Samiur Rahman Mukul. At this repository i will be build a `Compl
 
 |  #  | Projects                                                                                                   | Live Preview                                             |
 | :-: | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| 01  | [Todo App](https://github.com/SamiurRahmanMukul/Complete-MERN-TODO-Application/tree/master/todo-fronted)   | [Click Here ↗](https://mukul-todo-app.netlify.app)       |
-| 02  | [API Routes](https://github.com/SamiurRahmanMukul/Complete-MERN-TODO-Application/tree/master/todo-backend) | [Click Here ↗](https://mukul-todo-app-new.herokuapp.com) |
+| 01  | [Todo App](https://github.com/varsha/Complete-MERN-TODO-Application/tree/master/todo-fronted)   | [Click Here ↗](https://varsha-todo-app.netlify.app)       |
+| 02  | [API Routes](https://github.com/varsha/Complete-MERN-TODO-Application/tree/master/todo-backend) | [Click Here ↗](https://varsha-todo-app-new.herokuapp.com) |
 
 <!-- live api documentation -->
 
@@ -36,23 +36,23 @@ Hello 👋, I'm Samiur Rahman Mukul. At this repository i will be build a `Compl
 |--------------------------------------------------------------------------------------------------------|
 | METHOD:    URL:                                        // DESCRIPTION                                  |
 |--------------------------------------------------------------------------------------------------------|
-| GET:      https://mukul-todo-app-new.herokuapp.com/                        // defaults welcome routes  |
-| GET:      https://mukul-todo-app-new.herokuapp.com/api/v1/todos-all        // get all todos            |
-| GET:      https://mukul-todo-app-new.herokuapp.com/api/v1/todo/:id         // get a single todo        |
-| POST:     https://mukul-todo-app-new.herokuapp.com/api/v1/todo/new         // create a new todo        |
-| POST:     https://mukul-todo-app-new.herokuapp.com/api/v1/todos-many       // create many todos        |
-| PUT:      https://mukul-todo-app-new.herokuapp.com/api/v1/todo/:id         // update a todo            |
-| DELETE:   https://mukul-todo-app-new.herokuapp.com/api/v1/todo/:id         // delete a todo            |
+| GET:      https://varsha-todo-app-new.herokuapp.com/                        // defaults welcome routes  |
+| GET:      https://varsha-todo-app-new.herokuapp.com/api/v1/todos-all        // get all todos            |
+| GET:      https://varsha-todo-app-new.herokuapp.com/api/v1/todo/:id         // get a single todo        |
+| POST:     https://varsha-todo-app-new.herokuapp.com/api/v1/todo/new         // create a new todo        |
+| POST:     https://varsha-todo-app-new.herokuapp.com/api/v1/todos-many       // create many todos        |
+| PUT:      https://varsha-todo-app-new.herokuapp.com/api/v1/todo/:id         // update a todo            |
+| DELETE:   https://varsha-todo-app-new.herokuapp.com/api/v1/todo/:id         // delete a todo            |
 |--------------------------------------------------------------------------------------------------------|
 ```
 
 <!-- my social media links -->
 
-[facebook-url]: https://www.faceook.com/SamiurRahmanMukul
-[instagram-url]: https://www.instagram.com/samiur_rahman_mukul
-[twitter-url]: https://www.twitter.com/SamiurRahMukul
-[linkedin-url]: https://www.linkedin.com/in/SamiurRahmanMukul
-[github-url]: https://www.github.com/SamiurRahmanMukul
+[facebook-url]: https://www.faceook.com/varsha
+[instagram-url]: https://www.instagram.com/varsha
+[twitter-url]: https://www.twitter.com/varsha
+[linkedin-url]: https://www.linkedin.com/in/varsha
+[github-url]: https://www.github.com/varsha
 
 <!-- shield icon links -->
 
