@@ -8,7 +8,25 @@
 
 ![App ScreenShot](https://raw.githubusercontent.com/Sreevarsha/Complete-MERN-TODO-Application/master/app_screenshot_v1.png)
 
-# Complete MERN Stack Todo Application
+# ToDo List Application Using MERN Stack
+
+## Project Details
+
+Project Title: ToDo List App
+
+Project Number: 14
+
+Customized by: SREE VARSHA GOUTHAMARAAJAN
+
+College: Sona College of Technology
+
+## Description
+
+This project is a MERN stack-based task management
+application for organizing daily activities.
+
+It supports task creation, viewing, updating,
+and deletion.
 
 Hello 👋, I'm Sreevarsha At this repository i will be build a `Complete MERN Stack TODO Application ☋`. Using `Node.js, Express.js, MongoDB, React.js, Redux.js & Tailwind CSS`. So are you interested at this project let's connect with me. Thanks
 
